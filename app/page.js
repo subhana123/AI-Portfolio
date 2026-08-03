@@ -38,9 +38,11 @@ export default function Home() {
       <section className="summary">
         <h2>About Me</h2>
         <p>
-          Highly motivated AI Robotics Engineer and Junior AI Developer with hands-on
-          experience in AI chatbots, Agentic AI workflows, RESTful APIs, and modern web
-          applications. Strong skills in FastAPI, Python, React, and AI automation.
+          Motivated and passionate AI Developer with a strong background in Computer Science and modern web
+          technologies. Skilled in Python, TypeScript, HTML, CSS, and Next.js with hands-on experience using advanced AI
+          tools such as Claude Code, Gemini CLI, and ChatGPT. Experienced in content creation, digital marketing, AI-based
+          solutions, and modern development workflows. Currently continuing AI studies through the Governor House AI
+          Program (Final Semester).
         </p>
       </section>
 
@@ -65,10 +67,13 @@ export default function Home() {
         <div className="grid">
           <div className="card">AI Chatbot with Memory</div>
           <div className="card">Agentic AI Automation</div>
-          <div className="card">FastAPI RESTful APIs</div>
-          <div className="card">React & Next.js Applications</div>
-            <div className="card">Frontend and Backend Project</div>
-              <div className="card">Python Projects</div>
+          <div className="card">Prompt Engineer</div>
+          <div className="card">Next.js Applications</div>
+          <div className="card">Frontend and Backend Project</div>
+          <div className="card">Python Projects</div>
+          <div className="card">Content Writing</div>
+          <div className="card">digital marketing</div>
+          <div className="card">Wordpress</div>
         </div>
       </section>
 
@@ -77,12 +82,17 @@ export default function Home() {
         <h2>Skills</h2>
         <div className="grid">
           <div className="card">Python</div>
-          <div className="card">FastAPI</div>
-          <div className="card">REST APIs</div>
+          <div className="card">React</div>
+          <div className="card">Docker</div>
           <div className="card">OpenAI API</div>
-          <div className="card">HTML / CSS / JavaScript</div>
-          <div className="card">React / Next.js</div>
-          <div className="card">Git & GitHub</div>
+          <div className="card">HTML / CSS </div>
+          <div className="card">Next.js</div>
+          <div className="card">Frontend Developer</div>
+          <div className="card">Javascript</div>
+            <div className="card">Typescript</div>
+            <div className="card">Prompt Engineer</div>
+            <div className="card">Content Writing</div>
+            <div className="card">Ms office</div>
         </div>
       </section>
 
@@ -91,7 +101,7 @@ export default function Home() {
         <h2>Education</h2>
         <ul>
           <li>BS Computer Science — Completed</li>
-          <li>AI Robotics Engineering — Ongoing</li>
+          <li>AI Robotics Engineering — final Semester</li>
           <li>DAE — 2013</li>
         </ul>
       </section>
